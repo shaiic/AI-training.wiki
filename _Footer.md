@@ -1,1 +1,1 @@
-Weekly report
+https://github.com/shaiic/AI-training/wiki/AI%E9%AB%98%E9%98%B6%E8%AF%BE%E7%A8%8B%E5%9F%B9%E8%AE%AD%E5%91%A8%E6%8A%A5%EF%BC%882019%E5%B9%B46%E6%9C%883%E6%97%A5-2019%E5%B9%B4%E6%9C%886%E6%97%A5%EF%BC%89
