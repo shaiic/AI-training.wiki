@@ -4,4 +4,4 @@ Welcome to the AI-training wiki!
 1. [高阶课程培训周报（2019年6月6日——2019年6月13日）](https://github.com/shaiic/AI-training/wiki/高阶课程培训周报（2019年6月6日——2019年6月13日）)
 2. [高阶课程培训周报（2019年6月14日——2019年6月20日）](https://github.com/shaiic/AI-training/wiki/高阶课程培训周报（2019年6月14日——2019年6月20日）)
 3. [高阶课程培训会议（2019年06月24日晚与宋驰讲师的会议交流）](https://github.com/shaiic/AI-training/wiki/高阶课程培训会议（2019年06月24日晚与宋驰讲师的会议交流）)
-4. [高阶课程培训周报（2019年6月20日——2019年6月27日）](https://github.com/shaiic/AI-training/wiki/高阶课程培训周报（2019年6月14日——2019年6月20日）)
+4. [高阶课程培训周报（2019年6月21日——2019年6月27日）](https://github.com/shaiic/AI-training/wiki/高阶课程培训周报（2019年6月21日——2019年6月27日）)
